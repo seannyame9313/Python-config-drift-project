@@ -7,11 +7,33 @@ current_json = "/Users/seannyame/Documents/Python-config-drift-project/current.j
 def read_json(json_file):
     with open(json_file,"r") as file: 
         base_data = json.load(file)
-    print(json.dumps(base_data))
+    return base_data
 
-read_json(baseline_json)
-read_json(current_json)
+print(read_json(baseline_json))
+print(read_json(current_json))
+
     
+# def compare_json(json1, joson2):
+#     before = read_json(json1)
+#     after = read_json(joson2)
+    
+
+
+#     report_dictionary = {}
+#     for i in after:
+#         print(after[i], before[i],"\n")
+#         if after[i] == before[i]: 
+#             report_dictionary[i] = {"mismatch": True}
+#         else:
+#             report_dictionary[i] = {"mismatch": False}
+            
+#     print(report_dictionary)
+
+
+
+# compare_json(baseline_json, current_json)
+
+
 
 
 
